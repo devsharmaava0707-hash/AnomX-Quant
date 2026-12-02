@@ -1,19 +1,24 @@
-# Python
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
 __pycache__/
 *.py[cod]
 
-# Virtual environment
-.venv/
-venv/
+# Jupyter
+.ipynb_checkpoints/
 
-# Secrets
-.env
-.env.*
-!.env.example
+# IDE
+.vscode/
 
-# Generated data
-data/raw/
-data/processed/
+# OS
+.DS_Store
+Thumbs.db
 
-# Python tooling
-.pytest_cache/
+# Temporary files
+*.log
+*.tmp
+# Trained model binaries
+MODELS/ISOLATION_FOREST/artifacts/*.joblib

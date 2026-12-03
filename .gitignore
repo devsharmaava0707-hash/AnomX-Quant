@@ -22,3 +22,14 @@ Thumbs.db
 *.tmp
 # Trained model binaries
 MODELS/ISOLATION_FOREST/artifacts/*.joblib
+# LSTM model artifacts
+
+
+# Isolation Forest artifacts
+MODELS/ISOLATION_FOREST/artifacts/*.joblib
+
+# Generated datasets
+data/raw/
+data/processed/
+# Generated LSTM sequence dataset
+MODELS/LSTM_AUTOENCODER/artifacts/sequences.npz
